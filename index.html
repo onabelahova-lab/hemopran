@@ -222,7 +222,7 @@ app.innerHTML=hud()+'<section class="win"><h2>'+(over?"Смена окончен
 document.getElementById("again").onclick=function(){home();window.scrollTo(0,0)};
 }
 load();
-var SHEET_URL="https://script.google.com/macros/s/AKfycbwMnDY5J0OrghvccK6iZi8YQOI0V0IRQ9DU1ZXfKO7x-hBnbSRVu8kiDfprHfa_mDDs/exec",TOKEN="Hemopran",PROF=null;
+var SHEET_URL="https://script.google.com/macros/s/AKfycbzQAzkKDifocIPHVnb4JpoyENo4A3MI8JwjBW6MXJAbJMcRnyVOvRIrdetwU8eDyzXv/exec",TOKEN="Hemopran",PROF=null;
 function loadProf(){try{PROF=JSON.parse(localStorage.getItem("pervo-prof")||"null")}catch(e){PROF=null}}
 function login(msg){
 app.innerHTML='<section class="win"><h2>Вход в смену</h2><p class="lead">Укажите данные, чтобы результаты попали в рейтинг.</p>'+(msg?'<p class="err" role="alert">'+msg+'</p>':'')+'<label>ФИО<input type="text" id="fio" autocomplete="name" value="'+(PROF?PROF.fio.replace(/"/g,""):"")+'"></label><label>Аптека (город, номер)<input type="text" id="apt" value="'+(PROF?PROF.apt.replace(/"/g,""):"")+'"></label><label class="chk"><input type="checkbox" id="cons"> Согласен на обработку этих данных для учёта результатов и выдачи призов</label><button class="go" id="ok">Войти</button></section>';
